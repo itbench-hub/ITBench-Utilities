@@ -30,3 +30,4 @@ docker buildx build --platform linux/amd64,linux/arm64 \
 
 - Make sure `docker buildx` is installed and configured with a builder that supports multi-platform builds.
 - You need to be logged in to the container registry (`icr.io`) before pushing.
+
